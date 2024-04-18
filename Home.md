@@ -3,7 +3,8 @@
 ---
 
 
-![github wiki](https://github.com/nmsu-cs/project-penguin-byte-java-squad/assets/122667255/4c626400-2198-4091-9be9-ffabdbdece00)/
+![github wiki](https://github.com/nmsu-cs/project-penguin-byte-java-squad/assets/122667255/4c626400-2198-4091-9be9-ffabdbdece00)
+
 image courtesy of DALL-E
 
 ### About
