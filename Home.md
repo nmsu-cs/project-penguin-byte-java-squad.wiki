@@ -16,7 +16,7 @@ Cooking Companion is a program that strives to ease the troubles of deciding wha
 [Sprints](https://github.com/nmsu-cs/project-penguin-byte-java-squad/wiki/Sprints)\
 [Nonfunctional Requirements](https://github.com/nmsu-cs/project-penguin-byte-java-squad/wiki/Nonfunctional-Requirements)\
 [Software Design](https://github.com/nmsu-cs/project-penguin-byte-java-squad/wiki/Software-Design)\
-[Verification and Validation]\
+[Verification and Validation](https://github.com/nmsu-cs/project-penguin-byte-java-squad/wiki/Verification-and-Validation)
 
 ### Contributors
 - Jack Nolen
