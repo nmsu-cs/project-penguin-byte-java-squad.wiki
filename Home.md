@@ -12,7 +12,7 @@ Cooking Companion is a program that strives to ease the troubles of deciding wha
 
 [Project Overview](https://github.com/nmsu-cs/project-penguin-byte-java-squad/wiki/Project-Overview)\
 [User Stories](https://github.com/nmsu-cs/project-penguin-byte-java-squad/wiki/User-Stories)\
-[Domain Model]\
+[Domain Model](https://github.com/nmsu-cs/project-penguin-byte-java-squad/wiki/Domain-Model)\
 [Sprints]\
 [Nonfunctional Requirements]\
 [Software Design]\
