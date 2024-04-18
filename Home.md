@@ -8,7 +8,7 @@
 image courtesy of DALL-E
 
 ### About
-Cooking Companion is a program that strives to ease the troubles of deciding what to eat as well as providing a platform for new or experienced cooks to discover new recipes. We've all been there, you open the pantry only to be met with a wall of ingredients/groceries with no clue about what to make with them. There are hundreds of ingredient combinations and numerous ways of preparing each one. This situation is a daunting task for any home cook. Cooking Companion aims to eliminate the ambiguity and bring users fresh ways to experience cooking.
+Cooking Companion is a program that strives to ease the troubles of deciding what to eat as well as providing a platform for new or experienced cooks to discover new recipes. We've all been there; you open the pantry only to be met with a wall of ingredients/groceries with no clue about what to make with them. There are hundreds of ingredient combinations and numerous ways of preparing each one. This situation is a daunting task for any home cook. Cooking Companion aims to eliminate the ambiguity and bring users fresh ways to experience cooking.
 
 ### Links
 
